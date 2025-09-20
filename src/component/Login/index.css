@@ -1,0 +1,116 @@
+.LoginMainContainer{
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+}
+
+.LoginImgContainer1{
+    background-image: url('https://i.pinimg.com/736x/45/5f/58/455f58c6fb4509b3cb4d5bf3abf9984b.jpg');
+    height: 100vh;
+    width: 50vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: flex-end;
+}
+
+.LoginPara{
+    color:#474c4d;
+    font-size: 30px;
+    padding-right: 50px;
+}
+
+.LoginContainer{
+    background-color: #a9e0e8;
+    height: 100vh;
+    width: 50vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.LoginText{
+    color: #202526;
+    font-size: 30px;
+    text-align: center;
+}
+
+.LoginForm{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;   
+    height: 80vh;
+    width: 40vw;
+    border: 2px solid #202526;
+    border-radius: 24px;
+}
+
+.LoginInputContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    width: 30vw;
+    border: 2px solid #202526;
+    background-color:transparent;
+    border-radius: 24px;
+    padding-right: 20px;
+    margin-bottom: 30px;
+}
+
+.InputLogin{
+    padding-left: 20px;
+    background-color: transparent;
+    height: 5vh;
+    width: 20vw;
+    background-size: cover;
+    border: none;
+    outline: none;
+    color: #202526;
+    font-size: 20px;
+}
+
+.InputLogin::placeholder{
+    color: #202526;
+    background-color: transparent;
+    font-size: 20px;
+}
+
+.Login_button{
+    background-color: transparent;
+    height: 7vh;
+    width: 32vw;
+    background-size: cover;
+    color: #202526;
+    font-size: 20px;
+    cursor: pointer;
+    border:2px solid #202526;
+    border-radius: 24px;
+}
+
+.Login_button:hover{
+    background-color: #202526;
+    height: 7vh;
+    width: 32vw;
+    background-size: cover;
+    color:  #a9e0e8;
+    font-size: 20px;
+    cursor: pointer;
+    border:2px solid #202526;
+    border-radius: 24px;
+}
+
+.RegisterSpan{
+    color: #fff;
+}
+
+.LinkRegister{
+    text-decoration: none;
+}

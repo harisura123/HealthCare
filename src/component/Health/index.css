@@ -1,0 +1,13 @@
+.HealthContainer{
+    display: flex;
+    flex-direction: column;
+}
+
+.Detailstext{
+    text-align: center;
+}
+
+.HealthLi{
+    color: #4a8761;
+    font-size: 30px;
+}

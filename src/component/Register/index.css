@@ -1,0 +1,107 @@
+.RegMainContainer{
+    background-color: #202526;
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.RegContainer{
+    background-color: #a9e0e8;
+    height: 100vh;
+    width: 50vw;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.RegText{
+    color: #202526;
+    font-size: 30px;
+    text-align: center;
+}
+
+.RegForm{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;   
+    height: 80vh;
+    width: 40vw;
+    border: 2px solid #202526;
+    border-radius: 24px;
+}
+
+.RegInputContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    width: 30vw;
+    border: 2px solid #202526;
+    background-color:transparent;
+    border-radius: 24px;
+    padding-right: 20px;
+    margin-bottom: 13px;
+}
+
+.RegLogin{
+    padding-left: 20px;
+    background-color: transparent;
+    height: 5vh;
+    width: 20vw;
+    background-size: cover;
+    border: none;
+    outline: none;
+    color: #202526;
+    font-size: 20px;
+}
+
+.RegLogin::placeholder{
+    color: #202526;
+    background-color: transparent;
+    font-size: 20px;
+}
+
+.Login_button{
+    background-color: transparent;
+    height: 7vh;
+    width: 32vw;
+    background-size: cover;
+    color: #202526;
+    font-size: 20px;
+    cursor: pointer;
+    border:2px solid #202526;
+    border-radius: 24px;
+}
+
+.Login_button:hover{
+    background-color: #202526;
+    height: 7vh;
+    width: 32vw;
+    background-size: cover;
+    color:  #a9e0e8;
+    font-size: 20px;
+    cursor: pointer;
+    border:2px solid #202526;
+    border-radius: 24px;
+}
+
+.RegisterSpan{
+    color: #fff;
+}
+
+.LinkRegister{
+    text-decoration: none;
+}
+
+.error_msg{
+    color: red;
+}
